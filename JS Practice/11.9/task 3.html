@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Дизайн банковской карты</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; }
+    .field { margin-bottom: 10px; }
+    #card {
+      margin-top: 20px;
+      width: 300px;
+      height: 180px;
+      border-radius: 12px;
+      background-color: #eee;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      font-weight: bold;
+    }
+    #cardText {
+      border: 2px solid #ccc;
+      padding: 5px;
+      outline: none;
+    }
+  </style>
+</head>
+<body>
+  <h1>Настройка банковской карты</h1>
+
+  <div class="field">
+    <label>Текст на карте:<br>
+      <input type="text" id="cardText" placeholder="Введите текст">
+    </label>
+  </div>
+
+  <div class="field">
+    <label>Цвет карты:<br>
+      <select id="cardColor">
+        <option value="red">Красный</option>
+        <option value="blue">Синий</option>
+        <option value="green">Зелёный</option>
+      </select>
+    </label>
+  </div>
+
+  <p id="card">Ваша карта</p>
+
+  <script src="task 3.js"></script>
+</body>
+</html>

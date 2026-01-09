@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Фильмотека (сервер)</title>
+  <link rel="stylesheet" href="15.8.css" />
+</head>
+<body>
+  <h1>Список фильмов</h1>
+
+  <form id="film-form">
+    <input type="hidden" id="filmId" />
+
+    <label for="title">Название:</label>
+    <input type="text" id="title" />
+    <div id="titleError" class="error"></div>
+
+    <label for="genre">Жанр:</label>
+    <input type="text" id="genre" />
+    <div id="genreError" class="error"></div>
+
+    <label for="releaseYear">Год:</label>
+    <input type="number" id="releaseYear" />
+    <div id="yearError" class="error"></div>
+
+    <label>
+      <input type="checkbox" id="isWatched" />
+      Успели посмотреть?
+    </label>
+
+    <input type="submit" id="submitBtn" value="Добавить фильм" />
+    <button type="button" id="cancelEditBtn" style="display: none">
+      Отмена
+    </button>
+  </form>
+
+  <div class="filters">
+    <label>
+      Название:
+      <input type="text" id="filterTitle" />
+    </label>
+
+    <label>
+      Жанр:
+      <input type="text" id="filterGenre" />
+    </label>
+
+    <label>
+      Год:
+      <input type="number" id="filterYear" />
+    </label>
+
+    <label>
+      Просмотрен:
+      <select id="filterWatched">
+        <option value="">Все</option>
+        <option value="true">Да</option>
+        <option value="false">Нет</option>
+      </select>
+    </label>
+
+    <button type="button" id="clearFiltersBtn">Сбросить фильтры</button>
+  </div>
+
+  <button type="button" id="deleteAllBtn">Удалить все</button>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Название</th>
+        <th>Жанр</th>
+        <th>Год</th>
+        <th>Успели посмотреть?</th>
+        <th>Действие</th>
+      </tr>
+    </thead>
+    <tbody id="film-tbody">
+    </tbody>
+  </table>
+
+  <script src="15.8.js"></script>
+</body>
+</html>

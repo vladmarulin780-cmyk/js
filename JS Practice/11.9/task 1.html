@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Опрос пользователя</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; }
+    .field { margin-bottom: 10px; }
+    .error { color: red; font-size: 12px; }
+    #result { margin-top: 20px; padding: 10px; border: 1px solid #ccc; }
+  </style>
+</head>
+<body>
+  <h1>Форма опроса</h1>
+
+  <form id="surveyForm">
+    <div class="field">
+      <label>Имя пользователя*:<br>
+        <input type="text" id="name">
+      </label>
+      <div id="nameError" class="error"></div>
+    </div>
+
+    <div class="field">
+      <label>Email*:<br>
+        <input type="email" id="email">
+      </label>
+      <div id="emailError" class="error"></div>
+    </div>
+
+    <div class="field">
+      <span>Пол:</span><br>
+      <label><input type="radio" name="gender" value="Мужской" checked> Мужской</label>
+      <label><input type="radio" name="gender" value="Женский"> Женский</label>
+    </div>
+
+    <div class="field">
+      <label>Оценка сервиса:<br>
+        <input type="range" id="rating" min="1" max="10" value="5">
+        <span id="ratingValue"></span>
+      </label>
+    </div>
+
+    <div class="field">
+      <span>Интересы:</span><br>
+      <label><input type="checkbox" value="Спорт" class="interest"> Спорт</label>
+      <label><input type="checkbox" value="Музыка" class="interest"> Музыка</label>
+      <label><input type="checkbox" value="Путешествия" class="interest"> Путешествия</label>
+      <label><input type="checkbox" value="Кино" class="interest"> Кино</label>
+    </div>
+
+    <div class="field">
+      <label>Дополнительные комментарии:<br>
+        <textarea id="comments" rows="3"></textarea>
+      </label>
+    </div>
+
+    <button type="submit">Отправить</button>
+  </form>
+
+  <div id="result" style="display:none;"></div>
+
+  <script src="task 1.js"></script>
+</body>
+</html>
+        

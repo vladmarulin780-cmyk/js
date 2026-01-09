@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+</head>
+<body>
+    <h1>Поиск минимального и максимального числа</h1>
+    <p class="all-elements"></p>
+    <button class="min">Найти минимальное число</button>
+    <button class="max">Найти максимальное число</button>
+    <p>Минимальное число: <span class="minNumber"></span></p>
+    <p>Максимальное число: <span class="maxNumber"></span></p> 
+
+    <script>
+
+        const allEl = document.querySelector('.all-elements')
+        const buttonMinEl = document.querySelector('.min')
+        const buttonMaxEl = document.querySelector('.max')
+        const minNumEl = document.querySelector('.minNumber')
+        const maxNumEl = document.querySelector('.maxNumber')
+
+        const meanArray = [3, 6, 13, 9, 21, 14]
+        let minItem = 10000000
+        let maxItem = -10000000
+
+
+        allEl.append(meanArray)
+
+        for (let i = 0; i < meanArray.length; i++) {
+            if (meanArray[i] < minItem) {
+                minItem = meanArray[i]
+            }
+            if (meanArray[i] > maxItem) {
+                maxItem = meanArray[i]
+            }
+        }
+
+        function addItem (item, element) {
+            const spanEl = document.createElement('span')
+            spanEl.textContent = item
+            element.append(spanEl)
+        }
+
+        buttonMaxEl.onclick = function() {
+            const spanMaxEl = document.createElement('span')
+            spanMaxEl.textContent = maxItem
+            maxNumEl.append(spanMaxEl)
+        }
+        buttonMinEl.onclick = function() {
+            const spanMinEl = document.createElement('span')
+            spanMinEl.textContent = minItem
+            minNumEl.append(spanMinEl)
+        }
+
+    </script>
+</body>
+</html>

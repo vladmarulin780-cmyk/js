@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Калькулятор доставки</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; }
+    .field { margin-bottom: 10px; }
+    .error { color: red; font-size: 12px; }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+    }
+    table, th, td {
+      border: 1px solid #ccc;
+    }
+    th, td {
+      padding: 10px;
+      text-align: left;
+    }
+  </style>
+</head>
+<body>
+  <h1>Калькулятор стоимости доставки</h1>
+
+  <form id="productForm">
+    <div class="field">
+      <label>Название товара:<br>
+        <input type="text" id="productName">
+      </label>
+      <div id="nameError" class="error"></div>
+    </div>
+
+    <div class="field">
+      <label>Вес (кг):<br>
+        <input type="number" id="productWeight" step="0.1">
+      </label>
+      <div id="weightError" class="error"></div>
+    </div>
+
+    <div class="field">
+      <label>Расстояние (км):<br>
+        <input type="number" id="productDistance" step="1">
+      </label>
+      <div id="distanceError" class="error"></div>
+    </div>
+
+    <button type="submit">Добавить товар</button>
+  </form>
+
+  <h2>Список товаров</h2>
+  <table class="product-table">
+    <thead>
+      <tr>
+        <th>Название товара</th>
+        <th>Вес (кг)</th>
+        <th>Расстояние (км)</th>
+        <th>Стоимость доставки</th>
+      </tr>
+    </thead>
+    <tbody id="productsBody">
+    </tbody>
+  </table>
+
+  <script src="task 2.js"></script>
+</body>
+</html>
